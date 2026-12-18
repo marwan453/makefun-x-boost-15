@@ -1,8 +1,8 @@
 # FootballGPT: Kevin Middleton vibe coded an AI assistant for soccer coaches
 
-![make.fun](https://make.fun/badge/boost-x-daily-20261218-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261218-2000/marwan453/makefun-x-boost-15/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261218-2000/marwan453/makefun-x-boost-15/reward.svg)
+[![make.fun · boost-x-daily-20261218-2000](https://make.fun/badge/boost-x-daily-20261218-2000.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261218-2000/marwan453/makefun-x-boost-15/rank.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261218-2000/marwan453/makefun-x-boost-15/reward.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261218-2000)
 
 Entry for the make.fun X-boost bounty of 18 December 2026:
 https://make.fun/bounty/boost-x-daily-20261218-2000
